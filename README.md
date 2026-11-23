@@ -1,15 +1,45 @@
-# 💫 About Me:
-🎓 CS @ KSIU — graduating July 2026<br>🌍 Cairo, Egypt · UTC+2 · Open to remote backend or DevOps roles<br>💬 I care about systems that actually work in production — observability, resilience, and clean architecture over tutorial projects<br>🏆 ICPC competitor · LeetCode active
+# Hi, I'm Ahmed 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-mahmoud-abbas)
+**Backend & DevOps Engineer | Automation & Agentic AI Trainee at Raya IT | ACR-QA · Kubernetes · Rust**
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+CS graduate based in Cairo, Egypt (UTC+2), open to remote and relocation roles in backend, DevOps and platform engineering. I like systems that hold up in production: observability, resilience and clean architecture over tutorial projects.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ahmed-145&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ahmed-145&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed-145&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[Portfolio](https://ahmed-145.vercel.app) · [LinkedIn](https://linkedin.com/in/ahmed-mahmoud-abbas) · [LeetCode](https://leetcode.com/u/Ahmeed145)
 
+## What I'm doing now
 
+- Automation & agentic AI trainee at **Raya IT**, building IT automation and AI agent workflows.
+- Working on **ACR-QA** and **ferrum**, both below.
+
+## Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**ACR-QA**](https://github.com/ahmed-145/ACR-QA) | Graduation project. A deterministic security scanner for AI-written code, no LLM in the loop. Findings are verified by firing a payload in a Docker sandbox, and results are signed. | Python, Docker, GitHub Actions |
+| [**ferrum**](https://github.com/ahmed-145/ferrum-ai-gateway) | OpenAI-compatible AI gateway in Rust. Provider routing, lock-free rate limiting, SSE streaming, retries with failover and Prometheus metrics. Performance figures in the repo are design targets, not measured results. | Rust, axum, tokio |
+| [**Nazir**](https://github.com/ahmed-145/Nazir) | Linux-native autonomous AI agent platform orchestrating Claude Code and Gemini CLI. | Python |
+| [**Essi**](https://github.com/ahmed-145/Essi) | Mobile app for learning Mattokki, an endangered Nubian language. Spaced-repetition engine in PostgreSQL on Supabase. | React Native, Expo, Supabase |
+| [**REDIS_RUST**](https://github.com/ahmed-145/REDIS_RUST) | Redis-style server written in Rust. | Rust |
+
+More on my [portfolio](https://ahmed-145.vercel.app), including DEPI DevOps capstone work and earlier experience at NBK Egypt.
+
+## Problem solving
+
+- 255 problems solved on LeetCode, 16 of them hard ([profile](https://leetcode.com/u/Ahmeed145))
+- ICPC ECPC 2024 Honorable Mention
+
+## Tech
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+## Get in touch
+
+Best way is [LinkedIn](https://linkedin.com/in/ahmed-mahmoud-abbas) or the contact section on my [portfolio](https://ahmed-145.vercel.app).
