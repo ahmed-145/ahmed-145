@@ -16,6 +16,7 @@ CS graduate based in Cairo, Egypt (UTC+2), open to remote and relocation roles i
 | Project | What it is | Stack |
 |---|---|---|
 | [**ACR-QA**](https://github.com/ahmed-145/ACR-QA) | Graduation project. A deterministic security scanner for AI-written code, no LLM in the loop. Findings are verified by firing a payload in a Docker sandbox, and results are signed. | Python, Docker, GitHub Actions |
+| [**oncall-triage-agent**](https://github.com/ahmed-145/oncall-triage-agent) | Kubernetes incident triage agent. Alertmanager alerts in, read-only evidence collected, likely cause ranked, and a Markdown report written for whoever is on call. Rules do the ranking, a small local model is optional. [Live demo](https://oncall-triage-agent.vercel.app/docs) | Python, FastAPI, Kubernetes |
 | [**ferrum**](https://github.com/ahmed-145/ferrum-ai-gateway) | OpenAI-compatible AI gateway in Rust. Provider routing, lock-free rate limiting, SSE streaming, retries with failover and Prometheus metrics. Performance figures in the repo are design targets, not measured results. | Rust, axum, tokio |
 | [**Nazir**](https://github.com/ahmed-145/Nazir) | Linux-native autonomous AI agent platform orchestrating Claude Code and Gemini CLI. | Python |
 | [**Essi**](https://github.com/ahmed-145/Essi) | Mobile app for learning Mattokki, an endangered Nubian language. Spaced-repetition engine in PostgreSQL on Supabase. | React Native, Expo, Supabase |
