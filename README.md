@@ -19,7 +19,7 @@ CS graduate based in Cairo, Egypt (UTC+2), open to remote and relocation roles i
 | [**oncall-triage-agent**](https://github.com/ahmed-145/oncall-triage-agent) | Kubernetes incident triage agent. Alertmanager alerts in, read-only evidence collected, likely cause ranked, and a Markdown report written for whoever is on call. Rules do the ranking, a small local model is optional. [Live demo](https://oncall-triage-agent.vercel.app) | Python, FastAPI, Kubernetes |
 | [**ferrum**](https://github.com/ahmed-145/ferrum-ai-gateway) | OpenAI-compatible AI gateway in Rust. Provider routing, lock-free rate limiting, SSE streaming, retries with failover and Prometheus metrics. Performance figures in the repo are design targets, not measured results. | Rust, axum, tokio |
 | [**Nazir**](https://github.com/ahmed-145/Nazir) | Linux-native autonomous AI agent platform orchestrating Claude Code and Gemini CLI. | Python |
-| [**Essi**](https://github.com/ahmed-145/Essi) | Mobile app for learning Mattokki, an endangered Nubian language. Spaced-repetition engine in PostgreSQL on Supabase. | React Native, Expo, Supabase |
+| **Essi** (private repo) | Mobile app for learning Mattokki, an endangered Nubian language. Spaced-repetition engine in PostgreSQL on Supabase. The MCP server for its lexicon is public: [essi-mcp](https://github.com/ahmed-145/essi-mcp). | React Native, Expo, Supabase |
 | [**REDIS_RUST**](https://github.com/ahmed-145/REDIS_RUST) | Redis-style server written in Rust. | Rust |
 
 More on my [portfolio](https://ahmed-145.vercel.app), including DEPI DevOps capstone work and earlier experience at NBK Egypt.
