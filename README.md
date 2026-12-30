@@ -15,14 +15,16 @@ CS graduate based in Cairo, Egypt (UTC+2), open to remote and relocation roles i
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**ACR-QA**](https://github.com/ahmed-145/ACR-QA) | Graduation project. A deterministic security scanner for AI-written code, no LLM in the loop. Findings are verified by firing a payload in a Docker sandbox, and results are signed. | Python, Docker, GitHub Actions |
+| [**ACR-QA**](https://github.com/ahmed-145/ACR-QA) | Security scanner for AI-written code. Scans are deterministic by default. It can check selected findings in a Docker sandbox and sign scan summaries. | Python, Docker, GitHub Actions |
 | [**oncall-triage-agent**](https://github.com/ahmed-145/oncall-triage-agent) | Kubernetes incident triage agent. Alertmanager alerts in, read-only evidence collected, likely cause ranked, and a Markdown report written for whoever is on call. Rules do the ranking, a small local model is optional. [Live demo](https://oncall-triage-agent.vercel.app) | Python, FastAPI, Kubernetes |
-| [**ferrum**](https://github.com/ahmed-145/ferrum-ai-gateway) | OpenAI-compatible AI gateway in Rust. Provider routing, lock-free rate limiting, SSE streaming, retries with failover and Prometheus metrics. Performance figures in the repo are design targets, not measured results. | Rust, axum, tokio |
-| [**Nazir**](https://github.com/ahmed-145/Nazir) | Linux-native autonomous AI agent platform orchestrating Claude Code and Gemini CLI. | Python |
-| **Essi** (private repo) | Mobile app for learning Mattokki, an endangered Nubian language. Spaced-repetition engine in PostgreSQL on Supabase. The MCP server for its lexicon is public: [essi-mcp](https://github.com/ahmed-145/essi-mcp). | React Native, Expo, Supabase |
-| [**REDIS_RUST**](https://github.com/ahmed-145/REDIS_RUST) | Redis-style server written in Rust. | Rust |
+| [**ferrum**](https://github.com/ahmed-145/ferrum-ai-gateway) | OpenAI-compatible AI gateway in Rust. Provider routing, SSE streaming, retries with failover and Prometheus metrics. | Rust, axum, tokio |
+| [**invoice-intake-triage**](https://github.com/ahmed-145/invoice-intake-triage) | Matches emailed invoices against purchase orders in a synthetic inbox. Posts valid invoices to a ledger and flags exceptions for review. | Python, SQLite |
+| [**whatsapp-enquiry-automation**](https://github.com/ahmed-145/whatsapp-enquiry-automation) | Rules-based WhatsApp demo that answers property enquiries, qualifies leads and books viewings using synthetic data. | Python, SQLite |
+| [**URL shortener**](https://github.com/ahmed-145/containerized-url-shortener-monnitoring) | DEPI DevOps capstone. Creates short links, tracks redirects and charts traffic, latency and errors. | Node.js, Docker Compose, Prometheus, Grafana |
+| [**Nazir**](https://github.com/ahmed-145/Nazir) | Linux agent platform that uses Claude Code or Codex for planning and review and Gemini CLI for execution. | Python |
+| [**essi-mcp**](https://github.com/ahmed-145/essi-mcp) | Gives coding assistants read-only access to the Mattokki (Kenzi Nubian) lexicon, lessons and learner review data. | Node.js, Supabase |
 
-More on my [portfolio](https://ahmed-145.vercel.app), including DEPI DevOps capstone work and earlier experience at NBK Egypt.
+See my [portfolio](https://ahmed-145.vercel.app) for more projects.
 
 ## Problem solving
 
